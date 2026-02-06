@@ -1,0 +1,19 @@
+﻿{
+	"pack": {
+		"pack_format": 48,
+		"description": [
+			{
+				"text": "Generic Survival Server Notice",
+				"color": "gold"
+			},
+			{
+				"text": "v1.1.4",
+				"color": "green"
+			},
+			{
+				"text": "Ethanolgie",
+				"color": "green"
+			}
+		]
+	}
+}
